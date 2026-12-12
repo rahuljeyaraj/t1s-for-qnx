@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Rahul Jeyaraj
+# SPDX-License-Identifier: Apache-2.0
+
+# Text files have LF on every platform, Windows included.
+* text=auto eol=lf

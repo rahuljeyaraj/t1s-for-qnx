@@ -1,0 +1,30 @@
+[submodule "qnx-t1s"]
+	path = qnx-t1s
+	url = https://github.com/rahuljeyaraj/qnx-t1s.git
+[submodule "qnx-t1s-can-gateway"]
+	path = qnx-t1s-can-gateway
+	url = https://github.com/rahuljeyaraj/qnx-t1s-can-gateway.git
+[submodule "qnx-gt911"]
+	path = qnx-gt911
+	url = https://github.com/rahuljeyaraj/qnx-gt911.git
+[submodule "qnx-tlv320aic3104"]
+	path = qnx-tlv320aic3104
+	url = https://github.com/rahuljeyaraj/qnx-tlv320aic3104.git
+[submodule "qnx-asm330lhh"]
+	path = qnx-asm330lhh
+	url = https://github.com/rahuljeyaraj/qnx-asm330lhh.git
+[submodule "qnx-sht4x"]
+	path = qnx-sht4x
+	url = https://github.com/rahuljeyaraj/qnx-sht4x.git
+[submodule "qnx-demo-app"]
+	path = qnx-demo-app
+	url = https://github.com/rahuljeyaraj/qnx-demo-app.git
+[submodule "t1s-node-esp32s3"]
+	path = t1s-node-esp32s3
+	url = https://github.com/rahuljeyaraj/t1s-node-esp32s3.git
+[submodule "can-node-rp2350"]
+	path = can-node-rp2350
+	url = https://github.com/rahuljeyaraj/can-node-rp2350.git
+[submodule "qnx-driver-codelabs"]
+	path = qnx-driver-codelabs
+	url = https://github.com/rahuljeyaraj/qnx-driver-codelabs.git
