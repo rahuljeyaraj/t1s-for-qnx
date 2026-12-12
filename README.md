@@ -14,6 +14,14 @@ The project also has drivers for a touch screen, an audio codec, a
 motion sensor and a climate sensor, an app that shows them all, and the
 firmware of the two nodes on the buses.
 
+![The Pi with QNX 8.0 running the T1S driver, the gateway and the other drivers, joined to the T1S pair and the CAN FD bus](media/what-it-does.png)
+
+Below is the whole setup on the bench. The LED grid on the left is on
+T1S and the one on the right is on CAN. The colours cross between them
+through the gateway.
+
+![The setup on the bench, with colours that cross between the LED grid of the T1S node and the LED grid of the CAN node](media/gateway-colours.gif)
+
 Each part is a repository of its own. This one collects them as git
 submodules, at versions that belong together.
 
