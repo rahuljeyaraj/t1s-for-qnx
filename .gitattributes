@@ -3,3 +3,7 @@
 
 # Text files have LF on every platform, Windows included.
 * text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary
